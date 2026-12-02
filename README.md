@@ -8,7 +8,7 @@ platform. Arabic and English, both fully RTL.
 work, and the parts that were hard to get right. Code is available on request.
 
 > **Status:** built and tested locally; not deployed to production yet, and the payment integration
-> (Paymob) is still in test mode. The screenshots below are from the working build.
+> (Paymob) is still in test mode. Screenshots of the working build are available on request.
 
 ## Screenshots
 
