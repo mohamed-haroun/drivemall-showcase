@@ -12,9 +12,8 @@ work, and the parts that were hard to get right. Code is available on request.
 
 ## Screenshots
 
-<!-- Filled in with real screenshots of the running app. -->
-
-_Coming next: the 3D city, a store page, checkout, and the merchant dashboard._
+The app runs locally. Screenshots of the 3D city, a store page, checkout and the merchant
+dashboard are available on request.
 
 ## What it does
 
